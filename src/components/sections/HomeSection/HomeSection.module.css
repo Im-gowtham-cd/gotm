@@ -1,0 +1,160 @@
+.Home {
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.HomeContainer {
+  --value: 0%;
+  --pika: 0%;
+  height: 200vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(90Deg, var(--text) 0%, var(--text) var(--value), var(--bg) var(--value), var(--bg) 100%);
+}
+
+.HeroContainer {
+  color: var(--text);
+  mix-blend-mode: difference;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  align-items: center;
+  justify-content: end;
+  height: 100vh;
+  width: 100%;
+}
+
+.HomeFooterContainer {
+  height: 6vh;
+  width: 100%;
+  background-color: var(--text);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.PiKaCHu {
+  position: absolute;
+  top: -150%;
+  height: 90px;
+  width: 110px;
+  left: var(--pika);
+  mix-blend-mode: difference;
+}
+
+.FrontEndContainer {
+  height: 80vh;
+  width: 90%;
+  mix-blend-mode: difference;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "c1 c1 c1"
+    "d1 d1 d2";
+  font-family: 'Rom';
+  align-items: center;
+}
+
+.frontContainer {
+  grid-area: c1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.frontText {
+  font-size: 250px;
+  grid-area: h1;
+  font-family: 'Rom';
+}
+
+.frontBar {
+  font-size: 200px;
+  grid-area: s1;
+  display: flex;
+  justify-content: center;
+  height: 10%;
+  width: 60%;
+  background: var(--text);
+}
+
+.frontTextEnd {
+  font-size: 250px;
+  grid-area: h2;
+}
+
+.devText {
+  font-size: 250px;
+  grid-area: d1;
+  width: 100%;
+  perspective: 800px;
+  transform-style: preserve-2d;
+  transform: scale(1, 2);
+}
+
+.char {
+  display: inline-block;
+  backface-visibility: hidden;
+  letter-spacing: 10px;
+  transition: transform 0.1s linear;
+}
+
+.devContainer {
+  grid-area: d2;
+}
+
+.devTextEnd {
+  font-size: 20px;
+  font-family: 'KGT';
+  width: 100%;
+  text-align: justify;
+}
+
+.InfiniteScrollConainer {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+  width: 100%;
+}
+
+.InfiniteScrollAnime {
+  width: max-content;
+  display: flex;
+  gap: 100px;
+  height: 100%;
+}
+
+.InfiniteScrollContent {
+  height: 100%;
+  width: max-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  animation: infiniteScroll 10s linear infinite;
+  gap: 100px;
+  color: var(--bg);
+  font-size: 20px;
+  font-family: var(--font-unbounded);
+}
+
+@keyframes infiniteScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
