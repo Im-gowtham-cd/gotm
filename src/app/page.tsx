@@ -4,9 +4,7 @@ import { KeyframeEaseIn } from '@boxicons/react';
 import HomeStyle from './page.module.css';
 import { useRef, useEffect, useState } from 'react';
 import { createTimeline } from 'animejs';
-import Home from '@/pages/home/page'
-
-// import { useRouter } from 'next/navigation'
+import HomeSection from '@/components/sections/HomeSection/HomeSection';
 
 export default function App() {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -31,28 +29,23 @@ export default function App() {
     tl.add(textRef.current, {
       paddingLeft: ['0%', '65%'],
     }, '-=3000');
-
   }, []);
-
-  // const router = useRouter();
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      // router.push('/home')
       setRenderHomeState(true);
-      // console.log('1')
-    }, 4000)
+    }, 4000);
 
-    return () => clearTimeout(timer)
-  }, [])
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
-      {renderHomeState ? (<Home />) : (
+      {renderHomeState ? (
+        <HomeSection />
+      ) : (
         <div ref={containerRef} className={HomeStyle.HomeContainer}>
-          <div className={HomeStyle.LoadingTextContainer}>
-            <p className={HomeStyle.LoadingText}></p>
-          </div>
+          <div className={HomeStyle.LoadingTextContainer}></div>
 
           <div className={HomeStyle.GoTMContainer}>
             <h1 className={HomeStyle.HomeTitle}>goTm</h1>
@@ -70,6 +63,5 @@ export default function App() {
         </div>
       )}
     </>
-
   );
 }

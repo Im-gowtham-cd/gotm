@@ -6,27 +6,27 @@
 
 @font-face {
   font-family: 'PGR';
-  src: url('../../assets/font/PGR.ttf');
+  src: url('/fonts/PGR.ttf');
 }
 
 @font-face {
   font-family: 'Charger';
-  src: url('../../assets/font/ChargerEcoBold.otf');
+  src: url('/fonts/ChargerEcoBold.otf');
 }
 
 @font-face {
   font-family: 'Rom';
-  src: url('../../assets/font/Romien.otf');
+  src: url('/fonts/Romien.otf');
 }
 
 @font-face {
   font-family: 'Gondens';
-  src: url('../../assets/font/Gondens\ DEMO.otf');
+  src: url('/fonts/Gondens DEMO.otf');
 }
 
 @font-face {
   font-family: 'KGT';
-  src: url('../../assets/font/KGThinkingOutLoud.ttf');
+  src: url('/fonts/KGThinkingOutLoud.ttf');
 }
 
 :root{
@@ -35,6 +35,6 @@
 }
 
 body{
-  width: fit-content;
-  height: fit-content;
+  width: 100%;
+  min-height: 100vh;
 }

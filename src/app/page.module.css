@@ -35,12 +35,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  /* color: ; */
   mix-blend-mode: difference;
-}
-
-.LoadingText {
-  color: var(--text);
 }
 
 .LoadingBarContainer {
@@ -68,8 +63,7 @@
 }
 
 .LoadingBarWelcome {
-  /* transform: translateX(0%); */
-  padding-left: 0%; 
+  padding-left: 0%;
   mix-blend-mode: difference;
   color: var(--text);
   font-size: clamp(10px, 15vw, 40px);

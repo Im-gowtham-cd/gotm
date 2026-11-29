@@ -1,5 +1,4 @@
 .navBarContainer {
-    /* border: 1px solid var(--text); */
     color: var(--text);
     mix-blend-mode: difference;
     position: fixed;
@@ -12,7 +11,6 @@
     align-items: center;
     justify-content: space-between;
     width: 90vw;
-    /* padding: 1% 0; */
     height: 10vh;
 }
 
@@ -28,11 +26,8 @@
     height: 100%;
     width: 30vw;
     display: flex;
-    /* padding: 2%; */
-    display: flex;
     align-items: center;
     justify-content: space-evenly;
-    /* border: 1px solid var(--text); */
     mix-blend-mode: difference;
     color: var(--text);
     list-style: none;
